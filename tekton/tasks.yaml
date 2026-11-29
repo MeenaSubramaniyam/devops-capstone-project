@@ -67,7 +67,7 @@ spec:
       description: Database connection string
       type: string
       default: "sqlite:///test.db"
-steps:
+  steps:
     - name: nosetests
       image: python:3.9-slim
       workingDir: $(workspaces.source.path)
